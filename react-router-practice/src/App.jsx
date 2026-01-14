@@ -9,9 +9,15 @@ import NotFound from './Components/NotFound'
 import ProtectedRoute from './Components/ProtectedRoute'
 import Products from "./pages/Products"
 import DynamicCircle from "./Components/DynamicCircle"
+import Profile from "./pages/Profile"
 import { Provider } from 'react-redux'
 
 import store from './store'
+import { Profiler } from "react"
+import Posts from "./pages/Posts"
+import Rating from "./Components/Rating"
+import TrafficLight from "./Components/TrafficLight"
+import Accordian from "./pages/Accordian"
 
 function App() {
 
@@ -49,6 +55,26 @@ function App() {
           element: <DynamicCircle/>
         },
         {
+          path: "profile",
+          element: <Profile />
+        },
+        {
+          path: "posts",
+          element: <Posts/>
+        },
+        {
+          path: "rating",
+          element: <Rating/>
+        },
+        {
+          path:"traffic-light",
+          element: <TrafficLight/>
+        },
+        {
+          path: "accordian",
+          element: <Accordian/>
+        }
+        ,{
           path: "*",
           element: <NotFound/>
         }

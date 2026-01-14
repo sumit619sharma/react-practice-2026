@@ -6,7 +6,7 @@ export const PostList = () => {
 
     const {data, error, isLoading, query,setQuery} = useServerSearch('https://jsonplaceholder.typicode.com/posts');
 
-    
+    console.log("posts component rendered");
 
   return (
     <>

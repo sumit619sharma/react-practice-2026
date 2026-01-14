@@ -6,6 +6,7 @@ export const useServerSearch = (apiUrl) => {
     const [error, setError] = useState(null);
     const [query, setQuery] = useState('');
 
+        
 
     useEffect(() => {
         
@@ -26,11 +27,12 @@ export const useServerSearch = (apiUrl) => {
                 }
                 const result = await res.json();
                 setData(result);
+                setIsLoading(false);
                 
             } catch (error) {
                  setError(error.message);
             } finally {
-                setIsLoading(false);
+
             }
         }, 400);
 

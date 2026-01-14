@@ -1,0 +1,49 @@
+/* .rating-container {
+    display: flex;
+    gap: 10px;
+}
+
+.rating-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.rating-star {
+    width: 30px;
+    height: 30px;
+    background-color: gray;
+    border-radius: 50%;
+}
+
+
+
+
+
+.hover {
+    background-color: lightgoldenrodyellow;
+    cursor: pointer;
+}
+.active {
+    background-color: gold;
+} */
+
+
+.star-container {
+  display: flex;
+  gap: 8px;
+}
+
+.star {
+  font-size: 32px;
+  cursor: pointer;
+  color: #ccc;
+}
+
+.star.active {
+  color: gold;
+}
